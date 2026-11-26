@@ -4,11 +4,11 @@
 
 ![ViralTools](https://img.shields.io/badge/ViralTools.pk-13_Tools-7c3aed?style=for-the-badge)
 ![Free](https://img.shields.io/badge/FREE-No_Login_No_Pay-00C7B7?style=for-the-badge)
-![Live](https://img.shields.io/badge/LIVE-viraltoolsbyshahab.netlify.app-00BFFF?style=for-the-badge&logo=netlify)
+![Live](https://img.shields.io/badge/LIVE-viraltools-pk.netlify.app-00BFFF?style=for-the-badge&logo=netlify)
 
 **Your All-in-One Toolkit for Daily Viral Tasks**
 
-[▶️ **Live Demo**](https://viraltoolsbyshahab.netlify.app/) | [📸 Screenshot](#-preview) | [🛠️ Tech Stack](#️-tech-stack)
+[▶️ **Live Demo**](https://viraltools-pk.netlify.app/) | [📸 Screenshot](#-preview) | [🛠️ Tech Stack](#️-tech-stack)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 ## 📸 Preview
 
-![ViralTools Preview](https://raw.githubusercontent.com/shahabkhanprofessional-coder/Shahabkhanprofessional-coder/main/images/viraltools.png)
+![ViralTools Preview](https://raw.githubusercontent.com/shahabkhan4636/Shahabkhanprofessional-coder/main/images/viraltools.png)
 
 ---
 
@@ -51,14 +51,14 @@
 
 ## 📦 How to Run Locally
 ```bash
-git clone https://github.com/shahabkhanprofessional-coder/ViralTools.pk.git
+git clone https://github.com/shahabkhan4636/ViralTools.pk.git
 cd ViralTools.pk
 # Just open index.html in browser — no build needed!
 ```
 
 ## 📫 Creator
 **Shahab Khan** — Software Engineering @ Iqra University, Islamabad  
-📧 shahabkhanprofessional@gmail.com | [Profile](https://github.com/shahabkhanprofessional-coder)
+📧 shahabkhanprofessional@gmail.com | [Profile](https://github.com/shahabkhan4636)
 
 ---
 
